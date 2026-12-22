@@ -118,15 +118,15 @@ The Excel file has a second sheet with the dataset's citation and licence.
 
 ## Plot
 
-| Call | Shows |
-|---|---|
-| `data.plot(color_by=...)` | Individual spectra, coloured by group or numeric trait |
-| `data.plot_mean(group_by=..., band="std")` | Mean and spread per group |
-| `data.plot_heatmap(sort_by=...)` | Every spectrum as an image row |
-| `data.plot_correlation("trait")` | Correlation of a trait with each band |
-| `data.plot_metadata("column")` | Histogram or category counts |
-| `ecosis.plotting.plot_metadata(hits, "theme")` | The same, for search results |
-| `ecosis.plotting.plot_locations(data)` | Where spectra or datasets were collected |
+| Call                                             | Shows                                                  |
+| ------------------------------------------------ | ------------------------------------------------------ |
+| `data.plot(color_by=...)`                      | Individual spectra, coloured by group or numeric trait |
+| `data.plot_mean(group_by=..., band="std")`     | Mean and spread per group                              |
+| `data.plot_heatmap(sort_by=...)`               | Every spectrum as an image row                         |
+| `data.plot_correlation("trait")`               | Correlation of a trait with each band                  |
+| `data.plot_metadata("column")`                 | Histogram or category counts                           |
+| `ecosis.plotting.plot_metadata(hits, "theme")` | The same, for search results                           |
+| `ecosis.plotting.plot_locations(data)`         | Where spectra or datasets were collected               |
 
 Each returns a matplotlib `Axes` and accepts `ax=` and `title=`. Figures are sized
 and lettered for a two-column journal page. Save them with:
@@ -159,3 +159,28 @@ pip install -e .[dev]
 pytest              # offline
 pytest -m network   # against the live EcoSIS service
 ```
+
+## Citation
+
+If this package helps your work, please cite it:
+
+> Gupta, S. K. (2026). *ecosis: a Python client for the Ecological Spectral
+> Information System* (Version 0.1.0) [Computer software].
+
+```bibtex
+@software{gupta2026,
+  author  = {Gupta, Sharad Kumar},
+  title   = {ecosis: a Python client for the Ecological Spectral Information System},
+  year    = {2026},
+  version = {0.1.0},
+}
+```
+
+Please also cite every EcoSIS dataset you use: `info.citation` and `info.doi` give
+the reference its contributors asked for. This package is not affiliated with
+EcoSIS.
+
+## Contact
+
+Sharad Kumar Gupta - questions, bug reports and suggestions are welcome:
+sharadgupta27@gmail.com
