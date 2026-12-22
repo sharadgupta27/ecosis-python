@@ -1,5 +1,8 @@
 # ecosis
 
+[![PyPI version](https://img.shields.io/pypi/v/ecosis)](https://pypi.org/project/ecosis/)
+[![Downloads](https://static.pepy.tech/badge/ecosis)](https://pepy.tech/project/ecosis)
+
 Fetch, analyse and plot spectra from [EcoSIS](https://www.ecosis.org), the
 Ecological Spectral Information System. This is an unofficial client.
 
