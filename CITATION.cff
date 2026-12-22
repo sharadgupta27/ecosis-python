@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ecosis: a Python client for the Ecological Spectral Information System"
+type: software
+authors:
+  - family-names: Gupta
+    given-names: Sharad Kumar
+    email: skg.tau@gmail.com
+version: 0.1.0
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/sharadgupta27/ecosis-python"
+keywords: [ecosis, spectroscopy, remote sensing, hyperspectral, reflectance, ecology]
