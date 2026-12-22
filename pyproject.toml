@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ecosis"
+version = "0.1.0"
+description = "Fetch, analyse and visualise spectra from the EcoSIS spectral library (ecosis.org)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["ecosis", "spectroscopy", "remote sensing", "hyperspectral", "reflectance", "ecology"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = ["matplotlib>=3.8", "numpy>=1.24", "pandas>=2.0", "pillow>=9.1", "requests>=2.28"]
+
+[project.optional-dependencies]
+excel = ["openpyxl"]
+xarray = ["xarray"]
+dev = ["openpyxl", "pytest", "xarray"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ecosis = ["py.typed", "data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not network'"
+markers = ["network: tests that contact the live EcoSIS API (run with: pytest -m network)"]
